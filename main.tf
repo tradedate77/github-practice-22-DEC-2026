@@ -8,7 +8,7 @@ terraform {
     }
   }
 
- #edit the bucket and region to appropriate values
+ # edit the bucket and region to appropriate values
   backend "s3" {
     bucket       = "20-dec-2026-sunday-lab"
     key          = "actions/state"
