@@ -8,7 +8,7 @@ terraform {
     }
   }
 
-   backend "s3" {
+  backend "s3" {
     bucket       = "20-dec-2026-sunday-lab"
     key          = "actions/state"
     region       = "us-east-1"
